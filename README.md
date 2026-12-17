@@ -1,4 +1,14 @@
-# Vintage-Pac-Man-Website
-• Collaborated with a team to build a responsive 5-page website featuring Home, History, Impact, How to Play, and Contact pages using structured HTML 
-• Designed the layout, color scheme, and navigation bar with CSS 
-• Built an interactive playable practice Pac-Man game, animations, buttons, and a functional contact form using JavaScript
+Duane Reece's Contributions
+* Assisted with project planning.
+* Developed the "How to Play" page.
+* Linked the game to the main webpage.
+* Added and linked image assets throughout the website.
+* Tested webpage links and image paths to ensure content loaded correctly.
+* Collaborated with team members to troubleshoot and improve the website.
+  
+Jayla Cockerham's Contributions
+* Assisted with project planning.
+* Developed Navigation bar
+* Created the "Contact" Page (validated contact form (JS), responsive images with defined display/max-width)
+* Styled each page (CSS), implemented Google Fonts, organized page content
+* Collaborated with team members to troubleshoot and improve the website.
